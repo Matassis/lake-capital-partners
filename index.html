@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lake Capital Partners</title>
-<meta name="description" content="Lake Capital Partners.">
+<meta name="description" content="Lake Capital Partners acquires established companies and runs them from the inside.">
 <meta name="theme-color" content="#011A27">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,6 +18,7 @@ html[lang="en"] [lang="pt-BR"],html[lang="pt-BR"] [lang="en"],html[lang="en"] .t
 
 #water{position:fixed;top:0;left:0;width:100%;height:100vh;height:100lvh;display:block;background:linear-gradient(#010f19 0%,#0a2433 45%,#38433f 63%,#071d2a 64%,#010f19 100%)}
 .lang{position:fixed;z-index:3;top:max(18px,env(safe-area-inset-top));right:clamp(12px,3vw,36px);min-height:44px;padding:0 14px;background:none;border:0;color:var(--cream);font:400 14px Jost,system-ui,sans-serif;letter-spacing:.08em;cursor:pointer;transition:color .3s}
+@media(max-width:1100px){.lang{position:absolute}}
 .lang:hover{color:var(--sand)}
 .lang:focus-visible{outline:1px solid var(--sand);outline-offset:2px}
 
@@ -32,13 +33,23 @@ h1{font:500 clamp(52px,min(13vw,21svh),168px)/1 Cinzel,Georgia,serif;letter-spac
 .line{font:400 clamp(34px,5.4vw,76px)/1.14 "Cormorant Garamond",Georgia,serif;max-width:22ch;text-wrap:balance}
 .js .line{opacity:0;filter:blur(8px);transition:opacity 1.8s ease,filter 1.8s ease}
 .js .line.in{opacity:1;filter:none}
+.how{padding-block:clamp(88px,14vh,150px)}
+h2,h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.14}
+h2{font-size:clamp(34px,4.4vw,60px)}
+h3{font-size:clamp(27px,2.6vw,34px);color:var(--sand)}
+.how ol{list-style:none;margin:clamp(36px,6vh,64px) 0 0;padding:0;width:100%;max-width:900px;text-align:left}
+.how li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:8px 40px;align-items:baseline;padding:clamp(20px,3.2vh,30px) 0;border-top:1px solid rgba(207,190,163,.22)}
+.how li p{font-size:18px;color:#D5DBDC}
+@media(max-width:640px){.how li{grid-template-columns:minmax(0,1fr)}.how li p{font-size:17px}}
+.js .rv{opacity:0;transition:opacity 1.6s ease}
+.js .rv.in{opacity:1}
 footer{position:relative;z-index:2;padding:0 28px max(32px,env(safe-area-inset-bottom));text-align:center;font-size:14px;color:#9FB0B9}
 
 @keyframes rise{from{opacity:0;letter-spacing:.6em;filter:blur(14px)}to{opacity:1;letter-spacing:.3em;filter:blur(0)}}
 @keyframes line{from{transform:scaleX(0)}to{transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-@media(prefers-reduced-motion:reduce){h1,.sub i,.sub span,.cue{animation:none}.js .line{opacity:1;filter:none;transition:none}}
+@media(prefers-reduced-motion:reduce){h1,.sub i,.sub span,.cue{animation:none}.js .line,.js .rv{opacity:1;filter:none;transition:none}}
 </style>
 <script>
 {
@@ -63,6 +74,15 @@ footer{position:relative;z-index:2;padding:0 28px max(32px,env(safe-area-inset-b
   </section>
   <section class="scene">
     <p class="line"><span lang="en">What matters happens below the surface.</span><span lang="pt-BR">O que importa acontece abaixo da superfície.</span></p>
+  </section>
+  <section class="scene how" id="how">
+    <h2 class="rv"><span lang="en">How it works</span><span lang="pt-BR">Como funciona</span></h2>
+    <ol>
+      <li class="rv"><h3><span lang="en">We choose</span><span lang="pt-BR">Escolhemos</span></h3><p><span lang="en">Established companies that make things, in markets with strong demand and with room to grow.</span><span lang="pt-BR">Empresas estabelecidas, que produzem, em mercados com demanda forte e com espaço para crescer.</span></p></li>
+      <li class="rv"><h3><span lang="en">We acquire</span><span lang="pt-BR">Adquirimos</span></h3><p><span lang="en">Our investors bring the capital, both to buy the company and to expand it.</span><span lang="pt-BR">Nossos investidores trazem o capital, tanto para a compra da empresa quanto para a sua expansão.</span></p></li>
+      <li class="rv"><h3><span lang="en">We step in</span><span lang="pt-BR">Entramos</span></h3><p><span lang="en">We run the business ourselves, from the inside, with professional management, efficiency and technology.</span><span lang="pt-BR">Assumimos a gestão, de dentro do negócio, com profissionalismo, eficiência e tecnologia.</span></p></li>
+      <li class="rv"><h3><span lang="en">We raise its value</span><span lang="pt-BR">Elevamos o valor</span></h3><p><span lang="en">The goal is a stronger company, worth more, with the result shared with those who invested.</span><span lang="pt-BR">O objetivo é uma empresa mais forte, que vale mais, com o resultado dividido com quem investiu.</span></p></li>
+    </ol>
   </section>
   <section class="scene">
     <p class="line"><span lang="en">Few companies.<br>Our full attention.</span><span lang="pt-BR">Poucas empresas.<br>Toda a nossa atenção.</span></p>
@@ -141,6 +161,9 @@ void main(){
 
   const io=new IntersectionObserver(es=>{for(const e of es)e.target.classList.toggle('in',e.isIntersecting)},{rootMargin:'-18% 0px'});
   document.querySelectorAll('.line').forEach(el=>io.observe(el));
+
+  const once=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');once.unobserve(e.target)}},{rootMargin:'0px 0px -10% 0px'});
+  document.querySelectorAll('.rv').forEach(el=>once.observe(el));
 
   const cv=document.getElementById('water');
   const gl=cv.getContext('webgl',{antialias:false,alpha:false});
