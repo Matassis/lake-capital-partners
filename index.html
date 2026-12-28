@@ -41,7 +41,9 @@ h3{font-size:clamp(27px,2.6vw,34px);color:var(--sand)}
 .how li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:8px 40px;align-items:baseline;padding:clamp(20px,3.2vh,30px) 0;border-top:1px solid rgba(207,190,163,.22)}
 .how li p{font-size:18px;color:#D5DBDC}
 @media(max-width:640px){.how li{grid-template-columns:minmax(0,1fr)}.how li p{font-size:17px}}
-.js .rv{opacity:0;transition:opacity 1.6s ease}
+.btn{display:inline-flex;align-items:center;min-height:50px;margin-top:clamp(28px,5vh,44px);padding:0 32px;border:1px solid var(--sand);color:var(--cream);text-decoration:none}
+.btn:hover,.btn:focus-visible{background:var(--sand);color:var(--deep);outline:0}
+.js .rv{opacity:0;transition:opacity 1.6s ease,background .3s,color .3s}
 .js .rv.in{opacity:1}
 footer{position:relative;z-index:2;padding:0 28px max(32px,env(safe-area-inset-bottom));text-align:center;font-size:14px;color:#9FB0B9}
 
@@ -86,6 +88,10 @@ footer{position:relative;z-index:2;padding:0 28px max(32px,env(safe-area-inset-b
   </section>
   <section class="scene">
     <p class="line"><span lang="en">Few companies.<br>Our full attention.</span><span lang="pt-BR">Poucas empresas.<br>Toda a nossa atenção.</span></p>
+  </section>
+  <section class="scene contact" id="contact">
+    <h2 class="rv"><span lang="en">Get in touch</span><span lang="pt-BR">Entre em contato</span></h2>
+    <a class="btn rv" href="LINKEDIN_URL" target="_blank" rel="noopener"><span lang="en">Message us on LinkedIn</span><span lang="pt-BR">Fale com a gente no LinkedIn</span></a>
   </section>
 </main>
 <footer>© 2026 Lake Capital Partners</footer>
