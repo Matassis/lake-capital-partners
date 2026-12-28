@@ -19,6 +19,7 @@ header,main,footer{width:100%;max-width:1080px;margin:0 auto;padding-inline:clam
 header{display:flex;justify-content:space-between;align-items:center;padding-top:max(18px,env(safe-area-inset-top))}
 .home{display:inline-flex;align-items:center;min-height:44px;color:var(--cream);font:500 24px/1 Cinzel,Georgia,serif;letter-spacing:.3em;text-decoration:none}
 .lang{min-height:44px;padding:0;background:none;border:0;color:var(--cream);font:400 14px Jost,system-ui,sans-serif;letter-spacing:.08em;cursor:pointer}
+.contact{display:inline-flex;align-items:center;margin:0 20px 0 auto;text-decoration:none}
 .home:hover,.lang:hover{color:var(--sand)}
 a:focus-visible,button:focus-visible{outline:1px solid var(--sand);outline-offset:4px}
 h1,h2,.view{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;text-wrap:balance}
@@ -45,6 +46,7 @@ footer{padding-block:40px max(32px,env(safe-area-inset-bottom));font-size:14px;c
 <body>
 <header>
   <a class="home" href="../" aria-label="Lake Capital Partners">LAKE</a>
+  <a class="lang contact" href="https://www.linkedin.com/company/lake-capital-partners/" target="_blank" rel="noopener"><span lang="en">Contact</span><span lang="pt-BR">Contato</span></a>
   <button class="lang" id="lang" type="button"><span class="to-pt" lang="pt">Português</span><span class="to-en" lang="en-US">English</span></button>
 </header>
 <main>
