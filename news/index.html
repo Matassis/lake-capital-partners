@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News | Lake Capital Partners</title>
+<meta name="description" content="Selected news on acquisitions and company valuation, with a short comment from Lake.">
+<meta name="theme-color" content="#011A27">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Cormorant+Garamond:wght@400;500&family=Jost:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--deep:#011A27;--sand:#CFBEA3;--cream:#F7F2E9;--text:#D5DBDC;--quiet:#9FB0B9}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--deep) linear-gradient(#0d2f3e,#011A27 620px) no-repeat;color:var(--cream);font:400 18px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,p{margin:0}
+html[lang="en"] [lang="pt-BR"],html[lang="pt-BR"] [lang="en"],html[lang="en"] .to-en,html[lang="pt-BR"] .to-pt{display:none}
+header,main,footer{width:100%;max-width:1080px;margin:0 auto;padding-inline:clamp(22px,5vw,48px)}
+header{display:flex;justify-content:space-between;align-items:center;padding-top:max(18px,env(safe-area-inset-top))}
+.home{display:inline-flex;align-items:center;min-height:44px;color:var(--cream);font:500 24px/1 Cinzel,Georgia,serif;letter-spacing:.3em;text-decoration:none}
+.lang{min-height:44px;padding:0;background:none;border:0;color:var(--cream);font:400 14px Jost,system-ui,sans-serif;letter-spacing:.08em;cursor:pointer}
+.home:hover,.lang:hover{color:var(--sand)}
+a:focus-visible,button:focus-visible{outline:1px solid var(--sand);outline-offset:4px}
+h1,h2,.view{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;text-wrap:balance}
+h1{padding:clamp(56px,11vh,120px) 0 clamp(44px,8vh,84px);font-size:clamp(38px,5.4vw,68px);line-height:1.1;max-width:20ch}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:14px 48px;padding:clamp(34px,6vh,56px) 0;border-top:1px solid rgba(207,190,163,.22)}
+time{color:var(--quiet);font-size:16px;padding-top:.35em}
+h2{font-size:clamp(28px,3vw,38px);line-height:1.16}
+.fact{margin-top:14px;max-width:62ch;color:var(--text)}
+.view{margin-top:24px;max-width:36ch;font-size:clamp(23px,2.2vw,28px);line-height:1.3;color:var(--sand)}
+.source{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;color:var(--quiet);font-size:16px;text-underline-offset:4px;text-decoration-thickness:1px}
+.source:hover{color:var(--cream)}
+footer{padding-block:40px max(32px,env(safe-area-inset-bottom));font-size:14px;color:var(--quiet)}
+@media(max-width:700px){article{grid-template-columns:minmax(0,1fr)}time{padding:0}body{font-size:17px}}
+</style>
+<script>
+{
+  const root=document.documentElement;
+  let lang=new URLSearchParams(location.search).get('lang');
+  try{if(lang)localStorage.setItem('lang',lang);else lang=localStorage.getItem('lang')}catch{}
+  if(lang==='pt')root.lang='pt-BR';
+}
+</script>
+</head>
+<body>
+<header>
+  <a class="home" href="../" aria-label="Lake Capital Partners">LAKE</a>
+  <button class="lang" id="lang" type="button"><span class="to-pt" lang="pt">Português</span><span class="to-en" lang="en-US">English</span></button>
+</header>
+<main>
+  <h1><span lang="en">News on acquisitions and what companies are worth</span><span lang="pt-BR">Notícias sobre aquisições e o valor das empresas</span></h1>
+
+  <!-- To add a note: copy one <article>, newest first. -->
+  <article>
+    <time datetime="2026-12-21"><span lang="en">21 December 2026</span><span lang="pt-BR">21 de dezembro de 2026</span></time>
+    <div>
+      <h2><span lang="en">GM to buy a car plant in Brazil and invest R$ 1.4 billion in it</span><span lang="pt-BR">GM vai comprar uma fábrica no Brasil e investir R$ 1,4 bilhão nela</span></h2>
+      <p class="fact"><span lang="en">The plant is in Horizonte, in the state of Ceará, and the price was not disclosed. GM's long-term goal is to build 50,000 vehicles a year there. The deal still needs approval from Brazil's competition authority and is expected to close in the first half of 2027.</span><span lang="pt-BR">A planta fica em Horizonte, no Ceará, e o preço não foi divulgado. A meta de longo prazo da GM é produzir 50 mil veículos por ano ali. O negócio ainda depende da aprovação do Cade e deve ser concluído no primeiro semestre de 2027.</span></p>
+      <p class="view"><span lang="en">The purchase pays for what exists. The capital that comes after decides what it becomes.</span><span lang="pt-BR">A compra paga pelo que existe. O capital que vem depois decide o que aquilo vai ser.</span></p>
+      <a class="source" href="https://www.automotiveworld.com/news/gm-to-buy-former-ford-plant-in-brazil-invest-brl1-4bn/" target="_blank" rel="noopener"><span lang="en">Read at Automotive World</span><span lang="pt-BR">Ler na Automotive World (em inglês)</span></a>
+    </div>
+  </article>
+
+  <article>
+    <time datetime="2026-11-02"><span lang="en">2 November 2026</span><span lang="pt-BR">2 de novembro de 2026</span></time>
+    <div>
+      <h2><span lang="en">Why the average multiple says little about one manufacturer</span><span lang="pt-BR">Por que o múltiplo médio diz pouco sobre uma indústria</span></h2>
+      <p class="fact"><span lang="en">Manufacturers sold for an average of 7.3 times EBITDA in the first quarter, according to the US firm GF Data. In another database, those with US$ 1 to 5 million in revenue averaged 3.8 times. Individual deals ranged from below 2 to above 27.</span><span lang="pt-BR">Indústrias foram vendidas, em média, por 7,3 vezes o EBITDA no primeiro trimestre, segundo a americana GF Data. Em outra base, as que faturam de US$ 1 a 5 milhões ficaram em 3,8 vezes. Os negócios individuais foram de menos de 2 a mais de 27.</span></p>
+      <p class="view"><span lang="en">A multiple describes the market. The value is in what the company can still become.</span><span lang="pt-BR">O múltiplo descreve o mercado. O valor está no que a empresa ainda pode ser.</span></p>
+      <a class="source" href="https://www.industryweek.com/leadership/corporate-finance/article/55416053/ebitda-valuations-for-manufacturing-companies-arent-what-you-think" target="_blank" rel="noopener"><span lang="en">Read at IndustryWeek</span><span lang="pt-BR">Ler na IndustryWeek (em inglês)</span></a>
+    </div>
+  </article>
+
+  <article>
+    <time datetime="2026-09-18"><span lang="en">18 September 2026</span><span lang="pt-BR">18 de setembro de 2026</span></time>
+    <div>
+      <h2><span lang="en">Brazil sees fewer acquisitions, and larger ones</span><span lang="pt-BR">Brasil tem menos aquisições, e maiores</span></h2>
+      <p class="fact"><span lang="en">There were 834 transactions from January to August, 31% fewer than a year earlier, according to TTR Data. The median deal rose 61%, to R$ 252 million.</span><span lang="pt-BR">Foram 834 transações de janeiro a agosto, 31% menos que um ano antes, segundo a TTR Data. O valor mediano dos negócios subiu 61%, para R$ 252 milhões.</span></p>
+      <p class="view"><span lang="en">Headlines follow the largest deals. We look where there are fewer headlines.</span><span lang="pt-BR">As manchetes seguem os maiores negócios. Nós olhamos onde há menos manchetes.</span></p>
+      <a class="source" href="https://brazilianfinance.com/news/brazilian-m-and-a-deals-reach-ususd41-billion-in-2026-as-larger-transactions-gain-ground" target="_blank" rel="noopener"><span lang="en">Read at Brazilian Finance</span><span lang="pt-BR">Ler na Brazilian Finance (em inglês)</span></a>
+    </div>
+  </article>
+</main>
+<footer>© 2026 Lake Capital Partners</footer>
+<script>
+{
+  const root=document.documentElement;
+  const title=()=>{document.title=(root.lang==='en'?'News':'Notícias')+' | Lake Capital Partners'};
+  title();
+  document.getElementById('lang').addEventListener('click',()=>{
+    const pt=root.lang==='en';
+    root.lang=pt?'pt-BR':'en';
+    title();
+    try{localStorage.setItem('lang',pt?'pt':'en')}catch{}
+    const u=new URL(location.href);
+    if(u.searchParams.has('lang')){u.searchParams.delete('lang');try{history.replaceState(null,'',u)}catch{}}
+  });
+}
+</script>
+</body>
+</html>
